@@ -1,0 +1,27 @@
+# Sensitive files
+.env
+# Файлы с секретами
+.env
+.env.local
+.env.production
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+ENV/
+
+# Файлы IDE
+.idea/
+.vscode/
+*.iml
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Логи и базы данных
+*.log
+*.db
+*.sqlite3
